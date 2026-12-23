@@ -1,0 +1,6 @@
+{
+  "name": "SkillSync AI",
+  "description": "Intelligent Career Readiness & Skill Gap Analysis Platform with personalized roadmaps, job compatibility matching, and a What-If career simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
